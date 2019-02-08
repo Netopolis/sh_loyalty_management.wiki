@@ -3,7 +3,7 @@ Presentation slides   |    UML diagrams
 
 Live demo video (En and Fr)<br>
 [https://youtu.be/43YRfoXb7Eo](https://youtu.be/43YRfoXb7Eo)
-<br>
+&nbsp;<br>
 Original authors: Hugues Delalande and Cecile Boucajay<br>
 [[/images/Sgl_01_index.jpg|Front, customers area]]
 
