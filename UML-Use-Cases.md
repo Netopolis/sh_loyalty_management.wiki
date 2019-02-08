@@ -1,0 +1,1 @@
+UML Entities Class diagram  |  UML Use Cases  |  User stories loyalty card usage
