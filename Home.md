@@ -1,9 +1,9 @@
-Here are the presentation slides of our project (in french, they're not in English yet)<br>
+Here are the presentation slides of our project (mostly in french)<br>
 Presentation slides   |    UML diagrams
 
-Live demo video (En and Fr)<br>
-[https://youtu.be/43YRfoXb7Eo](https://youtu.be/43YRfoXb7Eo)
+Video demo (En and Fr)<br>
+[https://www.youtube.com/watch?v=Vgqx2-oihkw](https://www.youtube.com/watch?v=Vgqx2-oihkw)
 <br>
-Original authors: Hugues Delalande and Cecile Boucajay<br>
+Authors: Hugues Delalande and Cecile Boucajay<br>
 
 
