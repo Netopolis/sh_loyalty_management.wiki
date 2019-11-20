@@ -6,4 +6,3 @@ Video demo (En and Fr)<br>
 <br>
 Authors: Hugues Delalande and Cecile Boucajay<br>
 
-
